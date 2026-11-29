@@ -33,6 +33,7 @@ p{color:var(--mut);line-height:1.55;margin-bottom:14px;font-size:16px}
 .price span{font-size:15px}
 .fine{font-size:13px;color:var(--mut);text-align:center;margin-top:12px}
 .tag{display:inline-block;color:var(--rose);border:1px solid var(--rose);border-radius:20px;padding:4px 12px;font-size:13px;margin-bottom:12px}
+.warn{background:#2a1c18;border:1px solid var(--rose);color:var(--txt);border-radius:12px;padding:12px;font-size:15px;line-height:1.45;margin:16px 0 0;font-weight:600}
 .stats div{padding:10px 0;border-bottom:1px solid #2a2020}.stats div:last-child{border:0}.stats b{display:block;color:var(--rose);font-size:26px}.stats span{color:var(--mut);font-size:14px;line-height:1.4}
 .calc label{display:block;margin:12px 0 4px;font-size:15px}.calc input{width:100%;accent-color:#e2b29b}
 .calc .out{margin-top:16px;background:#0f0b0b;border-radius:12px;padding:14px;text-align:center}.calc .out b{display:block;font-size:30px;margin:2px 0 10px}.calc .out span{font-size:13px;color:var(--mut)}
@@ -84,7 +85,7 @@ a{color:var(--rose)}
     <h2 style="margin-top:20px">O que os números mostram</h2>
     <div class="card stats">
       <div><b>R$ 40 a R$ 100</b><span>quanto costuma custar um design com henna no Brasil (referência de mercado 2026)</span></div>
-      <div><b>R$ 84 a R$ 113</b><span>faixa de orçamentos de design de sobrancelhas em Fortaleza, média de R$ 100 (Cronoshare)</span></div>
+      <div><b>R$ 84 a R$ 113</b><span>faixa de orçamentos de design de sobrancelhas em Fortaleza na plataforma Cronoshare, média de R$ 100. É o serviço em geral, não só com henna.</span></div>
       <div><b>R$ 1.790</b><span>salário médio de admissão com carteira de designer de sobrancelhas (Ministério do Trabalho, 315 admissões, out/2025 a set/2026)</span></div>
       <div><b>R$ 1.518</b><span>renda típica de quem trabalha por conta própria no grupo unha, estética, maquiagem e sobrancelha (IBGE, PNAD 2025). Inclui quem faz só como renda extra.</span></div>
     </div>
@@ -96,28 +97,13 @@ a{color:var(--rose)}
       <input type="range" id="n" min="1" max="12" step="1" value="8" oninput="calc()">
       <label>Dias de trabalho no mês: <b id="vd">20</b></label>
       <input type="range" id="d" min="8" max="26" step="1" value="20" oninput="calc()">
+      <p class="warn">Exemplo de cálculo. Não é promessa nem garantia de ganho. Seu resultado depende de quantas clientes você atende, do seu preço e dos seus custos.</p>
       <div class="out"><span>Faturamento no mês</span><b id="rf">R$ 6.400</b>
-      <span>Depois de material (R$ 5 por atendimento) e MEI (R$ 86)</span><b id="rs" style="color:var(--rose)">R$ 5.514</b></div>
-      <p class="fine" style="text-align:left">Exemplo de cálculo, não é promessa nem garantia de ganho. O resultado depende de quantas clientes você consegue atender, do seu preço e dos seus custos. Mexa nos controles com os seus números. Quem está começando costuma ter agenda menor no início, e o MEI tem limite de faturamento anual.</p>
+      <span>Depois de só dois custos: material (R$ 5 por atendimento) e MEI (R$ 86). Não é lucro nem renda: faltam outros custos, como aluguel, transporte e impostos.</span><b id="rs" style="color:var(--rose)">R$ 5.514</b></div>
+      <p class="fine" style="text-align:left">Mexa nos controles com os seus números. Quem está começando costuma ter agenda menor no início, e o MEI tem limite de faturamento anual.</p>
     </div>
-    <button class="btn" onclick="show('offer')">Saiba mais sobre o curso</button>
+    <a class="btn" href="index.html">Saiba mais sobre o curso</a>
     <p class="fine">Fontes: <a href="https://divulgavagas.com.br/salario/designer-de-sobrancelhas">Divulga Vagas (dados do Ministério do Trabalho)</a>, <a href="https://carreirabeauty.com/quanto-ganha/designer-de-sobrancelha">CarreiraBeauty (IBGE PNAD 2025)</a>, <a href="https://agendzap.com.br/quanto-cobrar/sobrancelha">AgendZap</a>, <a href="https://vedumy.com.br/design-de-sobrancelha/">Vedumy</a>, <a href="https://www.cronoshare.com.br/servicos/design-sobrancelhas/ceara/fortaleza">Cronoshare</a>, <a href="https://mulheresdopoder.com.br/quanto-ganha-trabalhar-com-beleza/">Mulheres do Poder</a>.</p>
-  </section>
-
-  <section id="offer" class="hide">
-    <span class="tag">O curso</span>
-    <h1>Master em Sobrancelhas</h1>
-    <p>Aprenda design de sobrancelhas e henna online, no seu ritmo, e saia pronta para atender.</p>
-    <div class="card"><ul>
-      <li>Design Personalizado (7 aulas)</li>
-      <li>Design com Henna (5 aulas)</li>
-      <li>100% online, acesso vitalício</li>
-      <li>Suporte direto com a instrutora</li>
-      <li>Certificado de conclusão digital</li>
-      <li>Garantia de 7 dias</li></ul></div>
-    <div class="price"><s>De R$ 219,90</s><span class="big">R$ 99,90</span><span>à vista, ou em até 12x</span></div>
-    <a class="btn" href="https://pay.hotmart.com/N105791084B">Quero começar hoje</a>
-    <p class="fine">Pagamento seguro pela Hotmart. Página completa do curso: <a style="color:var(--rose)" href="index.html">leidsdesigner.github.io/master-sobrancelhas</a></p>
   </section>
   </div>
 <script>
