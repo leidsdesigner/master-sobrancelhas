@@ -7,6 +7,23 @@
 <meta name="description" content="Responda 5 perguntas rápidas e veja se o Master em Sobrancelhas combina com você.">
 <meta property="og:title" content="O Master em Sobrancelhas é para você?">
 <meta property="og:description" content="Responda 5 perguntas rápidas e descubra.">
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1672983220963755');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1672983220963755&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 <style>
 :root{--rose:#e2b29b;--rose2:#c98f74;--bg:#0b0909;--card:#171212;--txt:#f4ece8;--mut:#b9a9a2}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -28,16 +45,14 @@ p{color:var(--mut);line-height:1.55;margin-bottom:14px;font-size:16px}
 .card li{list-style:none;padding:7px 0 7px 28px;position:relative;color:var(--txt);font-size:16px}
 .card li:before{content:"\2713";position:absolute;left:0;color:var(--rose);font-weight:700}
 .price{text-align:center;background:var(--rose);color:#1a1110;border-radius:16px;padding:18px;margin:18px 0 6px}
-.price s{font-size:16px}
-.price .big{font-size:44px;font-weight:800;line-height:1.1;display:block}
+.price .big{font-size:36px;font-weight:800;line-height:1.2;display:block}
 .price span{font-size:15px}
 .fine{font-size:13px;color:var(--mut);text-align:center;margin-top:12px}
 .tag{display:inline-block;color:var(--rose);border:1px solid var(--rose);border-radius:20px;padding:4px 12px;font-size:13px;margin-bottom:12px}
-.warn{background:#2a1c18;border:1px solid var(--rose);color:var(--txt);border-radius:12px;padding:12px;font-size:15px;line-height:1.45;margin:16px 0 0;font-weight:600}
-.stats div{padding:10px 0;border-bottom:1px solid #2a2020}.stats div:last-child{border:0}.stats b{display:block;color:var(--rose);font-size:26px}.stats span{color:var(--mut);font-size:14px;line-height:1.4}
-.calc label{display:block;margin:12px 0 4px;font-size:15px}.calc input{width:100%;accent-color:#e2b29b}
-.calc .out{margin-top:16px;background:#0f0b0b;border-radius:12px;padding:14px;text-align:center}.calc .out b{display:block;font-size:30px;margin:2px 0 10px}.calc .out span{font-size:13px;color:var(--mut)}
 a{color:var(--rose)}
+.legal-footer{margin-top:36px;padding-top:18px;border-top:1px solid #2a2020;text-align:center;font-size:13px;color:var(--mut)}
+.legal-footer nav{display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:center;margin-top:10px}
+.legal-footer a{color:var(--rose);text-decoration:none}
 </style>
 </head>
 <body>
@@ -46,10 +61,10 @@ a{color:var(--rose)}
   <div class="bar"><i id="pb"></i></div>
 
   <section id="s0">
-    <h1>Viver de sobrancelhas pode ser o seu próximo passo?</h1>
-    <p>A profissão de designer de sobrancelhas é procurada por quem quer ter renda própria, atender as próprias clientes e organizar o próprio horário. Responda 5 perguntas rápidas e veja se o Master em Sobrancelhas combina com você.</p>
+    <h1>Aprender sobrancelha pode ser o seu próximo passo?</h1>
+    <p>O curso ensina a técnica passo a passo, com 2 módulos + aula bônus de epilação de buço, para quem quer aprender uma técnica e organizar o próprio horário. Responda 5 perguntas rápidas e veja se ele combina com o que você busca.</p>
     <button class="btn" onclick="go(1)">Começar o quiz</button>
-    <p class="fine">Leva menos de 1 minuto. Não pedimos seus dados.</p>
+    <p class="fine">Leva menos de 1 minuto. Não pedimos nome, e-mail nem telefone.</p>
   </section>
 
   <section id="s1" class="hide"><h2>Você já trabalha ou já trabalhou com beleza?</h2>
@@ -57,11 +72,11 @@ a{color:var(--rose)}
     <button class="opt" onclick="pick(1,'b')">Faço por hobby, em família ou amigas</button>
     <button class="opt" onclick="pick(1,'c')">Já atendo e quero me aperfeiçoar</button></section>
 
-  <section id="s2" class="hide"><h2>O que mais te atrai nessa profissão?</h2>
-    <button class="opt" onclick="pick(2,'a')">Ter minha própria renda</button>
+  <section id="s2" class="hide"><h2>O que mais te atrai nesse curso?</h2>
+    <button class="opt" onclick="pick(2,'a')">Ter uma habilidade nova</button>
     <button class="opt" onclick="pick(2,'b')">Fazer algo que eu amo</button>
-    <button class="opt" onclick="pick(2,'c')">Trabalhar com meu próprio horário</button>
-    <button class="opt" onclick="pick(2,'d')">Mudar de profissão</button></section>
+    <button class="opt" onclick="pick(2,'c')">Estudar no meu próprio horário</button>
+    <button class="opt" onclick="pick(2,'d')">Mudar o que eu faço hoje</button></section>
 
   <section id="s3" class="hide"><h2>Quanto tempo você consegue estudar por dia?</h2>
     <button class="opt" onclick="pick(3,'a')">Uns 30 minutos</button>
@@ -82,51 +97,59 @@ a{color:var(--rose)}
     <span class="tag">Seu resultado</span>
     <h1>O Master em Sobrancelhas combina com você!</h1>
     <p id="rtxt"></p>
-    <h2 style="margin-top:20px">O que os números mostram</h2>
-    <div class="card stats">
-      <div><b>R$ 40 a R$ 100</b><span>quanto costuma custar um design com henna no Brasil (referência de mercado 2026)</span></div>
-      <div><b>R$ 84 a R$ 113</b><span>faixa de orçamentos de design de sobrancelhas em Fortaleza na plataforma Cronoshare, média de R$ 100. É o serviço em geral, não só com henna.</span></div>
-      <div><b>R$ 1.790</b><span>salário médio de admissão com carteira de designer de sobrancelhas (Ministério do Trabalho, 315 admissões, out/2025 a set/2026)</span></div>
-      <div><b>R$ 1.518</b><span>renda típica de quem trabalha por conta própria no grupo unha, estética, maquiagem e sobrancelha (IBGE, PNAD 2025). Inclui quem faz só como renda extra.</span></div>
+    <div class="card">
+      <ul>
+        <li>2 módulos (Design personalizado e Design com henna) + aula bônus de epilação de buço</li>
+        <li>Acesso vitalício, para estudar no seu ritmo</li>
+        <li>Suporte direto com a instrutora</li>
+        <li>Garantia de 7 dias, com reembolso pela Hotmart</li>
+      </ul>
     </div>
-    <p>Por conta própria, o ganho é o preço de cada atendimento vezes quantos atendimentos você faz. Faça a sua conta:</p>
-    <div class="card calc">
-      <label>Preço do design com henna: <b id="vp">R$ 40</b></label>
-      <input type="range" id="p" min="40" max="100" step="5" value="40" oninput="calc()">
-      <label>Atendimentos por dia: <b id="vn">8</b></label>
-      <input type="range" id="n" min="1" max="12" step="1" value="8" oninput="calc()">
-      <label>Dias de trabalho no mês: <b id="vd">20</b></label>
-      <input type="range" id="d" min="8" max="26" step="1" value="20" oninput="calc()">
-      <p class="warn">Exemplo de cálculo. Não é promessa nem garantia de ganho. Seu resultado depende de quantas clientes você atende, do seu preço e dos seus custos.</p>
-      <div class="out"><span>Faturamento no mês</span><b id="rf">R$ 6.400</b>
-      <span>Depois de só dois custos: material (R$ 5 por atendimento) e MEI (R$ 86). Não é lucro nem renda: faltam outros custos, como aluguel, transporte e impostos.</span><b id="rs" style="color:var(--rose)">R$ 5.514</b></div>
-      <p class="fine" style="text-align:left">Mexa nos controles com os seus números. Quem está começando costuma ter agenda menor no início, e o MEI tem limite de faturamento anual.</p>
-    </div>
-    <a class="btn" href="index.html">Saiba mais sobre o curso</a>
-    <p class="fine">Fontes: <a href="https://divulgavagas.com.br/salario/designer-de-sobrancelhas">Divulga Vagas (dados do Ministério do Trabalho)</a>, <a href="https://carreirabeauty.com/quanto-ganha/designer-de-sobrancelha">CarreiraBeauty (IBGE PNAD 2025)</a>, <a href="https://agendzap.com.br/quanto-cobrar/sobrancelha">AgendZap</a>, <a href="https://vedumy.com.br/design-de-sobrancelha/">Vedumy</a>, <a href="https://www.cronoshare.com.br/servicos/design-sobrancelhas/ceara/fortaleza">Cronoshare</a>, <a href="https://mulheresdopoder.com.br/quanto-ganha-trabalhar-com-beleza/">Mulheres do Poder</a>.</p>
+    <div class="price"><span class="big">R$ 99,90</span></div>
+    <a class="btn" id="cta-curso" href="index.html">Saiba mais sobre o curso</a>
   </section>
+
+  <footer class="legal-footer">
+    <p>Curso Master em Sobrancelhas</p>
+    <p>Studio Leid's Designer · CNPJ 58.905.698/0001-74 · <a href="mailto:leidsdesigner.profissional@gmail.com">leidsdesigner.profissional@gmail.com</a></p>
+    <nav>
+      <a href="privacidade.html">Política de Privacidade</a>
+      <a href="termos.html">Termos de Uso</a>
+      <a href="contato.html">Contato</a>
+      <a href="https://wa.me/5585985308284?text=Oi+Leidi%21+Vi+a+p%C3%A1gina+do+curso+Master+em+Sobrancelhas+e+quero+tirar+uma+d%C3%BAvida+antes+de+me+inscrever." target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </footer>
   </div>
 <script>
 var ans={},cur=0;
 function show(id){document.querySelectorAll('section').forEach(function(s){s.classList.add('hide')});document.getElementById(id).classList.remove('hide');window.scrollTo(0,0)}
 function go(n){cur=n;show('s'+n);document.getElementById('pb').style.width=(n/5*100)+'%'}
 function pick(q,v){ans[q]=v;if(q<5){go(q+1)}else{finish()}}
-function brl(v){return 'R$ '+Math.round(v).toLocaleString('pt-BR')}
-function calc(){var p=+document.getElementById('p').value,n=+document.getElementById('n').value,d=+document.getElementById('d').value;
-document.getElementById('vp').textContent=brl(p);document.getElementById('vn').textContent=n;document.getElementById('vd').textContent=d;
-var f=p*n*d;document.getElementById('rf').textContent=brl(f);document.getElementById('rs').textContent=brl(Math.max(f-5*n*d-86,0))}
 function finish(){
   document.getElementById('pb').style.width='100%';
   var t={
-   a:'Você disse que não sabe por onde começar. O curso segue um passo a passo, do mapeamento ao design completo, e foi pensado para quem está começando.',
-   b:'Você tem receio de errar. O curso ensina a técnica com calma, aula por aula, e você conta com suporte direto da instrutora.',
-   c:'Você quer aprender henna. O curso tem um módulo só de Design com Henna, junto com o Design Personalizado.',
+   a:'Você disse que não sabe por onde começar. O curso ensina a técnica passo a passo, com 2 módulos + aula bônus de epilação de buço, e foi pensado para quem está começando.',
+   b:'Você tem receio de errar. O curso ensina a técnica com calma, e você conta com suporte direto da instrutora.',
+   c:'Você quer aprender henna. O curso tem 2 módulos (Design personalizado e Design com henna) + aula bônus de epilação de buço.',
    d:'Você tem pouco tempo. O acesso é vitalício e online, então você assiste quando puder, no seu ritmo.'
   };
-  var extra=ans[1]=='c'?' Como você já atende, vai poder refinar o que já faz.':'';
+  var extra=ans[1]=='c'?' Como você já atende, pode refinar o que já faz.':'';
   document.getElementById('rtxt').textContent=t[ans[4]]+extra+'';
-  calc();show('res');
+  show('res');
 }
+(function () {
+  var KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'src', 'sck', 'fbclid'];
+  var pageParams = new URLSearchParams(window.location.search);
+  var nextParams = new URLSearchParams();
+  KEYS.forEach(function (key) {
+    var value = pageParams.get(key);
+    if (value) nextParams.set(key, value);
+  });
+  var query = nextParams.toString();
+  if (!query) return;
+  var cta = document.getElementById('cta-curso');
+  if (cta) cta.setAttribute('href', 'index.html?' + query);
+})();
 </script>
 </body>
 </html>
